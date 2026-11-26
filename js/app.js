@@ -221,14 +221,22 @@
   function initMap() {
     if (typeof L === "undefined" || !STATE.cartes) return;
 
-    const topo = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
-      maxZoom: 16,
-      attribution: '&copy; <a href="https://openstreetmap.org/copyright">OpenStreetMap</a>, SRTM | Style: <a href="https://opentopomap.org">OpenTopoMap</a>'
+    const planIgn = L.tileLayer(
+      "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&FORMAT=image/png&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+      {
+        maxZoom: 18,
+        attribution: '&copy; <a href="https://www.ign.fr/">IGN — Géoplateforme</a>'
+      }
+    );
+
+    const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     });
 
-    const positron = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-      maxZoom: 18,
-      attribution: '&copy; OpenStreetMap &copy; CARTO'
+    const topo = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
+      maxZoom: 16,
+      attribution: '&copy; <a href="https://openstreetmap.org/copyright">OpenStreetMap</a>, SRTM | <a href="https://opentopomap.org">OpenTopoMap</a>'
     });
 
     const satellite = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
@@ -239,12 +247,17 @@
     STATE.map = L.map("leaflet-map", {
       center: STATE.cartes.parcours_global.centre,
       zoom: STATE.cartes.parcours_global.zoom,
-      layers: [positron],
+      layers: [planIgn],
       scrollWheelZoom: false
     });
 
     L.control.layers(
-      { "Carte claire (Carto)": positron, "Relief topographique": topo, "Vue satellite": satellite },
+      {
+        "Plan IGN (France)": planIgn,
+        "OpenStreetMap": osm,
+        "Relief topographique": topo,
+        "Vue satellite": satellite
+      },
       null,
       { position: "topright" }
     ).addTo(STATE.map);
