@@ -1,0 +1,201 @@
+{
+  "parcours_global": {
+    "centre": [49.05, 4.45],
+    "zoom": 6,
+    "etapes": [
+      { "ordre": 1, "date": "2 – 8 août 1914", "lieu": "Troyes (Aube)", "coords": [48.2973, 4.0744], "type": "mobilisation", "campagne_id": "lorraine-1914", "resume": "Formation et mobilisation du 42e BCP (usines Delostal et Journée) : 17 officiers, 1 118 hommes." },
+      { "ordre": 2, "date": "9 août – 28 sept. 1914", "lieu": "Lorraine — Grand-Couronné (Courbessaux / Haraucourt)", "coords": [48.6956, 6.3958], "type": "combat", "campagne_id": "lorraine-1914", "resume": "Premiers combats de Lorraine : Landremont, Sainte-Libaire, terrible bombardement de Courbessaux (5–6 sept.), bois d'Haraucourt (8–11 sept.) et Hoéville." },
+      { "ordre": 3, "date": "1er oct. 1914 – 12 mai 1915", "lieu": "Artois — Neuvireuil, Berthonval & Carency", "coords": [50.3789, 2.7042], "type": "combat", "campagne_id": "artois-carency", "resume": "Combats sanglants de Neuvireuil et Acheville (oct. 1914 : 486 pertes), guerre de tranchées devant le Bois 125 et prise victorieuse de Carency (9–12 mai 1915, citation à l'Ordre de la 10e Armée)." },
+      { "ordre": 4, "date": "Juin 1915 – 19 fév. 1916", "lieu": "Artois — Carleul, Souchez & Neuville-Saint-Vaast", "coords": [50.3890, 2.7350], "type": "combat", "campagne_id": "artois-souchez-folie", "resume": "Assauts du Château de Carleul (16 juin et 25 sept. 1915), Station de Souchez, puis secteur de Neuville-Saint-Vaast et des vergers de la Folie." },
+      { "ordre": 5, "date": "20 fév. – 8 mars 1916", "lieu": "Repos Artois / Oise (Fillièvres → Le Plessier-sur-Saint-Just)", "coords": [49.5050, 2.4547], "type": "repos", "campagne_id": "artois-souchez-folie", "resume": "Retrait d'Artois, création du 2e Peloton de Mitrailleuses et transit ferroviaire vers Verdun." },
+      { "ordre": 6, "date": "9 mars – 6 avril 1916", "lieu": "Verdun — Douaumont & Fleury", "coords": [49.2167, 5.4389], "type": "combat", "campagne_id": "verdun-1916", "resume": "Ravin de Vaux, tenue de la ligne à l'Est de la redoute de Douaumont (24–30 mars, attaque repoussée le 29), puis réserve à Fleury." },
+      { "ordre": 7, "date": "19 mai – 11 août 1916", "lieu": "Woëvre — Domèvre-en-Haye & Remenauville", "coords": [48.8764, 5.8819], "type": "combat", "campagne_id": "woevre-1916", "resume": "Secteur entre Bois de Mort-Mare et Bois-le-Prêtre. Réorganisation du 23 juin (passage à 3 compagnies actives, 10e Cie au dépôt). Repos à Toul." },
+      { "ordre": 8, "date": "14 août – 16 nov. 1916", "lieu": "Somme — Cléry, Biaches & La Maisonnette", "coords": [49.9578, 2.8858], "type": "combat", "campagne_id": "somme-1916", "resume": "Assauts meurtriers devant Cléry / Bois des Berlingots (13–20 sept.), secteur de Biaches (oct.) puis épreuve de la boue et des bombardements à La Maisonnette (30 oct.–4 nov.)." },
+      { "ordre": 9, "date": "20 déc. 1916 – 1er juin 1917", "lieu": "Oise / Aisne — Autrêches, Ailette, Folembray & Sinceny", "coords": [49.5419, 3.2894], "type": "combat", "campagne_id": "oise-aisne-1917", "resume": "C.R. de Hautebraye face à Autrêches, puis poursuite lors du repli allemand (mars 1917 : franchissement de l'Ailette, prise de Folembray et Verneuil), secteur de Sinceny–Barisis." },
+      { "ordre": 10, "date": "22 juin – 29 juil. 1917", "lieu": "Chemin des Dames — Braye-en-Laonnois & Chevregny", "coords": [49.4408, 3.6064], "type": "combat", "campagne_id": "chemindesdames-alsace-1917", "resume": "Un mois ininterrompu en tranchées (C.R. La Creute, C.R. Canal avec deux attaques allemandes repoussées les 4 et 8 juillet, Épine de Chevregny)." },
+      { "ordre": 11, "date": "30 juil. – 22 août 1917", "lieu": "Arpenans (Haute-Saône)", "coords": [47.6244, 6.4533], "type": "repos", "campagne_id": "chemindesdames-alsace-1917", "resume": "Repos et reconstitution après le Chemin des Dames avant la marche vers la Haute-Alsace." },
+      { "ordre": 12, "date": "26 août – 31 déc. 1917", "lieu": "Haute-Alsace / Sundgau — Aspach, Gildwiller & Buchwald", "coords": [47.7200, 7.1200], "type": "combat", "campagne_id": "chemindesdames-alsace-1917", "resume": "Travaux à Fulleren, puis C.R. d'Aspach, Michelbach (coup de main repoussé le 5 oct.), Gildwiller (coup de main réussi le 24 nov.) et Buchwald Sud. Fin 1917 à Guevenatten." }
+    ],
+    "trajets": [
+      { "de": [48.2973, 4.0744], "vers": [48.6956, 6.3958], "mode": "rail", "label": "8–9 août 1914 : Voie ferrée Troyes → Pont-Saint-Vincent" },
+      { "de": [48.6956, 6.3958], "vers": [50.3789, 2.7042], "mode": "rail", "label": "29 sept.–1er oct. 1914 : Voie ferrée Nancy → Rouvroy (Artois)" },
+      { "de": [50.3789, 2.7042], "vers": [50.3890, 2.7350], "mode": "marche", "label": "Juin 1915 : Décalage vers Carleul / Souchez / Neuville-St-Vaast" },
+      { "de": [50.3890, 2.7350], "vers": [49.5050, 2.4547], "mode": "rail", "label": "20 fév.–1er mars 1916 : Camions puis train vers Saint-Just-en-Chaussée" },
+      { "de": [49.5050, 2.4547], "vers": [49.2167, 5.4389], "mode": "rail", "label": "8–9 mars 1916 : Voie ferrée vers Sainte-Menehould puis Verdun" },
+      { "de": [49.2167, 5.4389], "vers": [48.8764, 5.8819], "mode": "marche", "label": "Avril–mai 1916 : Retrait de Verdun et marches vers Domèvre-en-Haye" },
+      { "de": [48.8764, 5.8819], "vers": [49.9578, 2.8858], "mode": "rail", "label": "12–21 août 1916 : Train Domgermain → Fouilloy puis camions vers la Somme" },
+      { "de": [49.9578, 2.8858], "vers": [49.5419, 3.2894], "mode": "marche", "label": "Nov.–déc. 1916 : Retrait de la Somme vers l'Oise et l'Aisne" },
+      { "de": [49.5419, 3.2894], "vers": [49.4408, 3.6064], "mode": "auto", "label": "21 juin 1917 : Camions Moyvillers → Braine puis Chemin des Dames" },
+      { "de": [49.4408, 3.6064], "vers": [47.6244, 6.4533], "mode": "rail", "label": "29–30 juil. 1917 : Voie ferrée Vierzy → Genevreuille (Haute-Saône)" },
+      { "de": [47.6244, 6.4533], "vers": [47.7200, 7.1200], "mode": "marche", "label": "23–26 août 1917 : Marches vers le Sundgau (Haute-Alsace)" }
+    ]
+  },
+  "batailles": [
+    {
+      "id": "lorraine-1914",
+      "titre": "1. Lorraine & Grand-Couronné (Août – Septembre 1914)",
+      "sous_titre": "De l'arrivée à Pont-Saint-Vincent aux bombardements de Courbessaux et du bois d'Haraucourt",
+      "centre": [48.74, 6.32],
+      "zoom": 11,
+      "points": [
+        { "nom": "Pont-Saint-Vincent", "coords": [48.6056, 6.0983], "type": "debarquement", "date": "9 août 1914", "desc": "Débarquement ferroviaire du bataillon venu de Troyes à 0 h 30." },
+        { "nom": "Landremont", "coords": [48.8758, 6.1286], "type": "tranchee", "date": "10–11 août 1914", "desc": "Première étape éprouvante sous la chaleur et organisation défensive à la Statue de la Vierge." },
+        { "nom": "Moivron / Bois de Juribois", "coords": [48.8206, 6.2492], "type": "tranchee", "date": "12–18 août 1914", "desc": "Travaux défensifs entre Sivry, Bratte et Moivron (encadré par les 269e et 32e RI)." },
+        { "nom": "Chénicourt / Ajoncourt / Aulnois", "coords": [48.8428, 6.2650], "type": "tranchee", "date": "19–20 août 1914", "desc": "Avant-postes face à la côte de Delme ; première perte nominative du bataillon (chasseur Cormée, 9e Cie)." },
+        { "nom": "Leyr", "coords": [48.8036, 6.2650], "type": "tranchee", "date": "21–24 août 1914", "desc": "Avant-postes avant la marche de nuit du 24 août vers le bois de Romémont." },
+        { "nom": "Buissoncourt / Bois de Froide Terre", "coords": [48.6783, 6.3450], "type": "combat", "date": "25 août & 7–9 sept. 1914", "desc": "Position d'avant-postes puis combats sous violente canonnade dans les vergers (8–9 sept.)." },
+        { "nom": "Courbessaux", "coords": [48.6956, 6.3958], "type": "combat", "date": "26 août – 6 sept. 1914", "desc": "Résistance de la 8e Cie à l'attaque de nuit du 4–5 sept., puis terrible bombardement des 5–6 sept. (96 pertes ; citation à l'Ordre de la 139e Brigade)." },
+        { "nom": "Bois et Ferme de Sainte-Libaire", "coords": [48.7120, 6.4050], "type": "combat", "date": "30 août – 4 sept. 1914", "desc": "Reconnaissances et tenue de nuit du bois de Sainte-Libaire en liaison avec le 269e RI." },
+        { "nom": "Bois d'Haraucourt", "coords": [48.6650, 6.3647], "type": "combat", "date": "9–11 sept. 1914", "desc": "Combats très meurtriers sous le feu de l'artillerie allemande (près de 90 pertes en deux jours)." },
+        { "nom": "Hoéville (côtes 301 & 328)", "coords": [48.7056, 6.4336], "type": "tranchee", "date": "13–15 sept. 1914", "desc": "Occupation des hauteurs d'Hoéville après le recul allemand." },
+        { "nom": "Einville-au-Jard & Maixe", "coords": [48.6542, 6.4864], "type": "cantonnement", "date": "17–27 sept. 1914", "desc": "Cantonnements aux salines et reconnaissances vers Bauzemont, Réchicourt et Parroy." }
+      ],
+      "lignes": [
+        { "points": [[48.6056, 6.0983], [48.8758, 6.1286], [48.8036, 6.2650], [48.6783, 6.3450], [48.6956, 6.3958], [48.7056, 6.4336], [48.6542, 6.4864]], "style": "mouvement", "label": "Déplacements d'août–septembre 1914" }
+      ]
+    },
+    {
+      "id": "artois-carency",
+      "titre": "2. Artois — Course à la mer & Bataille de Carency (Oct. 1914 – Mai 1915)",
+      "sous_titre": "Combats sanglants de Neuvireuil et Acheville, tranchées du Bois 125 et victoire de Carency",
+      "centre": [50.378, 2.74],
+      "zoom": 12,
+      "points": [
+        { "nom": "Rouvroy / Méricourt", "coords": [50.3980, 2.8850], "type": "debarquement", "date": "1er oct. 1914", "desc": "Débarquement ferroviaire venant de Nancy et cantonnements d'attente (Avion et Méricourt)." },
+        { "nom": "Neuvireuil", "coords": [50.3522, 2.9114], "type": "combat", "date": "2 oct. 1914", "desc": "Combat de rencontre violent à l'avant-garde de la 139e Brigade ; plusieurs officiers blessés." },
+        { "nom": "Fresnoy-en-Gohelle & Acheville", "coords": [50.3760, 2.8840], "type": "combat", "date": "2–3 oct. 1914", "desc": "Repli nocturne puis contre-attaque sur Acheville devant des forces très supérieures." },
+        { "nom": "Ferme de Berthonval", "coords": [50.3620, 2.7130], "type": "combat", "date": "5–27 oct. 1914", "desc": "Attaques de nuit sur le chemin creux vers La Targette (486 pertes du 2 au 9 oct.) puis garde des tranchées avec le 2e Zouaves." },
+        { "nom": "Mont-Saint-Éloi", "coords": [50.3514, 2.6925], "type": "cantonnement", "date": "10–25 oct. 1914", "desc": "Réserve de division ; remise de la Légion d'Honneur au Cdt Genet par le général Fayolle (11 oct.)." },
+        { "nom": "Château de la Haie", "coords": [50.3765, 2.6770], "type": "cantonnement", "date": "Nov. – déc. 1914", "desc": "Base de réserve immédiate lors des relèves quotidiennes devant Carency." },
+        { "nom": "Bois 125 (devant Carency)", "coords": [50.3750, 2.7210], "type": "combat", "date": "31 oct. 1914 – 22 avril 1915", "desc": "Tranchées face au Bois 125 ; attaque infructueuse du 18 déc. (54 pertes) et tranchées inondées (68 cas d'œdème aux pieds le 21 déc.)." },
+        { "nom": "Carency (Assaut 9–12 mai 1915)", "coords": [50.3789, 2.7042], "type": "combat", "date": "9–12 mai 1915", "desc": "Prise brillante des deux lignes allemandes (points B à γ) et pénétration dans Carency le 11 mai : 7 mitrailleuses, 1 canon-révolver, +200 prisonniers. Citation à l'Ordre de la 10e Armée." },
+        { "nom": "Grand-Servins", "coords": [50.4078, 2.6361], "type": "cantonnement", "date": "5–21 mai 1915", "desc": "Cantonnement d'alerte puis revue après la prise de Carency (19 mai)." },
+        { "nom": "Mingoval / Hermin / Caucourt", "coords": [50.3950, 2.5700], "type": "cantonnement", "date": "Hiver 1914 – printemps 1915", "desc": "Principaux cantonnements de repos et de reconstitution du bataillon." }
+      ],
+      "lignes": [
+        { "points": [[50.3980, 2.8850], [50.3522, 2.9114], [50.3760, 2.8840], [50.3620, 2.7130], [50.3789, 2.7042]], "style": "combat", "label": "Manœuvre d'octobre 1914 puis ancrage devant Carency" }
+      ]
+    },
+    {
+      "id": "artois-souchez-folie",
+      "titre": "3. Artois — Carleul, Souchez & Neuville-Saint-Vaast (Juin 1915 – Fév. 1916)",
+      "sous_titre": "Offensives de juin et septembre 1915 sur Carleul, puis guerre de mines devant La Folie",
+      "centre": [50.375, 2.70],
+      "zoom": 12,
+      "points": [
+        { "nom": "Château et Parc de Carleul", "coords": [50.3890, 2.7350], "type": "combat", "date": "16 juin & 25 sept. 1915", "desc": "Attaque meurtrière du 16 juin (132 pertes), puis enlèvement du Château et du parc le 25 septembre 1915 lors de l'offensive d'automne." },
+        { "nom": "Station de Souchez / Boyau de l'Église", "coords": [50.3911, 2.7433], "type": "combat", "date": "Juin – sept. 1915", "desc": "Tranchées Blanchetière, Nickler, Vaille et progression jusqu'à l'Est de Souchez les 25–27 septembre." },
+        { "nom": "Ablain-Saint-Nazaire", "coords": [50.3922, 2.7119], "type": "cantonnement", "date": "29 sept. – 5 oct. 1915", "desc": "Cantonnement aux abris Dufour et îlot de l'Église ; renfort de 205 hommes du 141e RI." },
+        { "nom": "Estrée-Cauchy & Houvelin", "coords": [50.4050, 2.5800], "type": "cantonnement", "date": "Juin – oct. 1915", "desc": "Bases d'alerte et de repos entre les séjours devant Carleul." },
+        { "nom": "Neuville-Saint-Vaast / Ouvrages Blancs", "coords": [50.3556, 2.7586], "type": "tranchee", "date": "Oct. 1915 – fév. 1916", "desc": "Positions de 2e ligne, route de Béthune, chemin des Carrières et chemin creux." },
+        { "nom": "Vergers de la Folie (Durand / Lambrigot / Naux)", "coords": [50.3680, 2.7780], "type": "combat", "date": "10 oct. 1915 – 14 fév. 1916", "desc": "1re ligne : attaque bloquée (11 oct.), attaque allemande repoussée (30 oct.), assaut de l'entonnoir B10 (2–3 fév. 1916, mort du Cne Blanchetière), gaz à la Tour du Pin (9–10 fév.)." },
+        { "nom": "Acq / Aubigny / Berles-Monchel", "coords": [50.3490, 2.6150], "type": "cantonnement", "date": "Oct. 1915 – fév. 1916", "desc": "Cantonnements de repos durant l'hiver 1915–1916." }
+      ],
+      "lignes": [
+        { "points": [[50.3890, 2.7350], [50.3911, 2.7433]], "style": "combat", "label": "Axe d'assaut Carleul → Souchez (25–26 sept. 1915)" },
+        { "points": [[50.3556, 2.7586], [50.3680, 2.7780]], "style": "combat", "label": "Secteur Neuville-St-Vaast → Vergers de la Folie" }
+      ]
+    },
+    {
+      "id": "verdun-1916",
+      "titre": "4. Bataille de Verdun — Douaumont & Fleury (Mars – Avril 1916)",
+      "sous_titre": "Quinze jours en première ligne devant Douaumont et en réserve à Fleury",
+      "centre": [49.175, 5.41],
+      "zoom": 12,
+      "points": [
+        { "nom": "Belrupt-en-Verdunois", "coords": [49.1333, 5.4414], "type": "cantonnement", "date": "19 mars 1916", "desc": "Dernier cantonnement avant la montée en ligne de nuit vers le fort de Douaumont." },
+        { "nom": "Ravin de Vaux (voie ferrée Vaux–Fleury)", "coords": [49.2055, 5.4550], "type": "tranchee", "date": "20–23 mars 1916", "desc": "Position de réserve sous les bombardements ; attaque allemande aux liquides enflammés le 22 mars." },
+        { "nom": "Est de la redoute de Douaumont", "coords": [49.2167, 5.4389], "type": "combat", "date": "24–30 mars 1916", "desc": "1re ligne (ordre droite→gauche : 7e, 10e, 9e, 8e Cies) ; attaque allemande repoussée le 29 mars." },
+        { "nom": "Caserne Villars (Quartier Bévaux, Verdun)", "coords": [49.1599, 5.3844], "type": "cantonnement", "date": "31 mars – 2 avril 1916", "desc": "Cantonnement après la relève par le 44e BCP." },
+        { "nom": "Fleury-devant-Douaumont", "coords": [49.1967, 5.4264], "type": "combat", "date": "2–3 avril 1916", "desc": "Engagement en réserve (la 8e Cie renforce le 360e RI en 1re ligne) avant relève par le 129e RI." },
+        { "nom": "Dugny-sur-Meuse", "coords": [49.1103, 5.3853], "type": "cantonnement", "date": "4–6 avril 1916", "desc": "Regroupement puis embarquement en camions à la Queue de Mala vers l'arrière." }
+      ],
+      "lignes": [
+        { "points": [[49.1333, 5.4414], [49.2055, 5.4550], [49.2167, 5.4389], [49.1599, 5.3844], [49.1967, 5.4264], [49.1103, 5.3853]], "style": "mouvement", "label": "Engagement à Verdun (19 mars – 6 avril 1916)" }
+      ]
+    },
+    {
+      "id": "woevre-1916",
+      "titre": "5. Woëvre — Domèvre-en-Haye & Remenauville (Mai – Juillet 1916)",
+      "sous_titre": "Secteur entre Bois de Mort-Mare et Bois-le-Prêtre, et réorganisation à trois compagnies",
+      "centre": [48.83, 5.91],
+      "zoom": 11,
+      "points": [
+        { "nom": "Remenauville (Sous-secteur Est)", "coords": [48.8764, 5.8819], "type": "combat", "date": "28 mai – 23 juil. 1916", "desc": "1re ligne tenue en alternance avec le 44e BCP (liaisons 269e et 279e RI) ; tirs de torpilles et pertes d'usure." },
+        { "nom": "Limey / Bois de la Chambrotte / Le Haricot", "coords": [48.8858, 5.8964], "type": "tranchee", "date": "Mai – juil. 1916", "desc": "P.C. du bataillon et abris de soutien immédiatement en arrière de la 1re ligne." },
+        { "nom": "Domèvre-en-Haye & Manonville", "coords": [48.8300, 5.9180], "type": "cantonnement", "date": "19 mai – 23 juil. 1916", "desc": "Cantonnements de réserve de secteur (baraquements de Saint-Jacques et La Montjoie)." },
+        { "nom": "Avrainville", "coords": [48.7725, 5.9369], "type": "cantonnement", "date": "23 juin & 23 juil. 1916", "desc": "Installation de la 10e Cie comme Compagnie de Dépôt divisionnaire lors de la réorganisation du 23 juin." },
+        { "nom": "Jaillon", "coords": [48.7586, 5.9669], "type": "cantonnement", "date": "5–13 juin 1916", "desc": "Cantonnement de repos du bataillon." },
+        { "nom": "Toul (Caserne La Marche) & Domgermain", "coords": [48.6750, 5.8917], "type": "debarquement", "date": "25 juil. – 12 août 1916", "desc": "Repos et renforts avant embarquement ferroviaire à Domgermain pour la Somme." }
+      ],
+      "lignes": [
+        { "points": [[48.8300, 5.9180], [48.8764, 5.8819], [48.7725, 5.9369], [48.6750, 5.8917]], "style": "mouvement", "label": "Secteur de Domèvre-en-Haye puis repli vers Toul" }
+      ]
+    },
+    {
+      "id": "somme-1916",
+      "titre": "6. Bataille de la Somme — Cléry, Biaches & La Maisonnette (Août – Nov. 1916)",
+      "sous_titre": "Combats des Berlingots, secteur de Biaches et enlizement sous le feu à La Maisonnette",
+      "centre": [49.935, 2.83],
+      "zoom": 12,
+      "points": [
+        { "nom": "Morcourt (Camps 54 & 59)", "coords": [49.8950, 2.6514], "type": "cantonnement", "date": "Sept. – nov. 1916", "desc": "Camp de repos et d'instruction ; prise de commandement du Cdt Béjard (27 sept.) et accidents de grenades (3–5 oct.)." },
+        { "nom": "Froissy (Camp 4) & Éclusier (Camps 50/55)", "coords": [49.9340, 2.7680], "type": "cantonnement", "date": "Août – nov. 1916", "desc": "Baraquements arrière, travaux téléphoniques de nuit et arrivée de l'équipe du canon de 37." },
+        { "nom": "Frise / Tranchées Barberousse & Rienzi", "coords": [49.9417, 2.8156], "type": "tranchee", "date": "29 août – 9 sept. 1916", "desc": "Position en réserve de Corps d'Armée et entretien des boyaux Aubert, Dolfuss et Romain-Desfossés." },
+        { "nom": "Feuillères", "coords": [49.9447, 2.8458], "type": "tranchee", "date": "12–16 sept. 1916", "desc": "Base de départ et bivouac de réserve de division à l'ouest de Cléry." },
+        { "nom": "Cléry-sur-Somme & Bois des Berlingots", "coords": [49.9615, 2.8980], "type": "combat", "date": "13–21 sept. 1916", "desc": "Assauts meurtriers du 13 sept. (Cdt Bessey de Boissy et 4 officiers blessés, +100 pertes troupe), tranchées de Van et Darfour, bombardement du 20 sept. (15 tués, 16 blessés)." },
+        { "nom": "Biaches", "coords": [49.9225, 2.9125], "type": "combat", "date": "6–12 oct. 1916", "desc": "Relève du 9e Cuirassiers le long du canal de la Somme après traversée du ravin des Colonels sous violent barrage." },
+        { "nom": "La Maisonnette (Stettin / Aubert / Dolfuss)", "coords": [49.9130, 2.9180], "type": "combat", "date": "30 oct. – 4 nov. 1916", "desc": "Relève dramatique du 159e RI dans la boue ; creusement d'une nouvelle 1re ligne sous bombardement continu (43 pertes le seul 3 nov.)." }
+      ],
+      "lignes": [
+        { "points": [[49.8950, 2.6514], [49.9417, 2.8156], [49.9615, 2.8980]], "style": "combat", "label": "Engagement de septembre 1916 sur Cléry / Berlingots" },
+        { "points": [[49.9340, 2.7680], [49.9225, 2.9125], [49.9130, 2.9180]], "style": "combat", "label": "Engagements d'octobre–novembre à Biaches et La Maisonnette" }
+      ]
+    },
+    {
+      "id": "oise-aisne-1917",
+      "titre": "7. Oise & Aisne — Autrêches, Ailette & Folembray (Déc. 1916 – Juin 1917)",
+      "sous_titre": "Secteur de Hautebraye puis poursuite du repli allemand jusqu'à Folembray et Sinceny",
+      "centre": [49.50, 3.19],
+      "zoom": 11,
+      "points": [
+        { "nom": "Attichy & Bitry", "coords": [49.4140, 3.0620], "type": "cantonnement", "date": "Déc. 1916 – mars 1917", "desc": "Cantonnements de repos et de réserve (Caverne Moufflaye) durant la tenue d'Autrêches." },
+        { "nom": "Hautebraye / Autrêches", "coords": [49.4425, 3.1244], "type": "combat", "date": "22 déc. 1916 – 5 mars 1917", "desc": "1re ligne face à Autrêches et Ferme St-Victor (P.A. Chevillecourt, Autrêches, Louvre) ; coup de main allemand repoussé au Saillant de l'Étoile (4 mars)." },
+        { "nom": "Moulin-sous-Touvent & Nampcel", "coords": [49.4750, 3.0850], "type": "mouvement", "date": "18–19 mars 1917", "desc": "Départ de la poursuite lors du repli allemand Alberich ; route réparée par les pionniers." },
+        { "nom": "Saint-Aubin & Blérancourt", "coords": [49.5110, 3.1710], "type": "cantonnement", "date": "20–23 mars & mai 1917", "desc": "Base de départ avant le franchissement de l'Ailette, puis cantonnement de repos à Blérancourt (2–18 mai)." },
+        { "nom": "Ailette / Marais-des-Champs & Champs", "coords": [49.5411, 3.2536], "type": "combat", "date": "24 mars 1917", "desc": "Franchissement nocturne de l'Ailette sous le feu (passerelle du Génie, tronc d'arbre et bac) et prise de Marais-des-Champs et Courbessaux." },
+        { "nom": "Folembray & Croupe de Verneuil", "coords": [49.5419, 3.2980], "type": "combat", "date": "26–27 mars 1917", "desc": "Prise de Folembray et de la croupe 121 (26 mars), puis assaut victorieux des 8e et 9e Cies jusqu'aux fermes Le Buin et Aumont (27 mars)." },
+        { "nom": "Amigny-Rouy / Sinceny / Barisis", "coords": [49.5964, 3.2850], "type": "combat", "date": "30 mars – 1er juin 1917", "desc": "Avant-postes devant la Maison Forestière de l'Épinais (coup de main repoussé le 13 avril) et réserve aux carrières Le Buin / Bernagousse (gaz le 26 avril)." }
+      ],
+      "lignes": [
+        { "points": [[49.4425, 3.1244], [49.4750, 3.0850], [49.5078, 3.1922], [49.5411, 3.2536], [49.5419, 3.2980], [49.5964, 3.2850]], "style": "combat", "label": "Poursuite du repli allemand (18–30 mars 1917)" }
+      ]
+    },
+    {
+      "id": "chemindesdames-alsace-1917",
+      "titre": "8. Chemin des Dames & Haute-Alsace (Juin – Décembre 1917)",
+      "sous_titre": "Défense de Braye-en-Laonnois (juillet), puis guerre de coups de main dans le Sundgau (sept.–déc.)",
+      "centre": [47.705, 7.125],
+      "zoom": 11,
+      "volet_secondaire": {
+        "titre": "Zoom Chemin des Dames (22 juin – 23 juillet 1917)",
+        "centre": [49.42, 3.59],
+        "zoom": 12
+      },
+      "points": [
+        { "nom": "Braine & Soupir (Aisne)", "coords": [49.4067, 3.5978], "type": "cantonnement", "date": "21–22 juin & 17–25 juil. 1917", "desc": "Cantonnements d'accès et de relève au pied du Chemin des Dames." },
+        { "nom": "Braye-en-Laonnois (C.R. La Creute & C.R. Canal)", "coords": [49.4408, 3.6064], "type": "combat", "date": "22 juin – 17 juil. 1917", "desc": "Deux attaques allemandes repoussées les 4 juillet (exploit du petit poste du caporal Besset) et 8 juillet sous de violents bombardements." },
+        { "nom": "Épine de Chevregny", "coords": [49.4610, 3.5940], "type": "combat", "date": "19–23 juil. 1917", "desc": "Dernier séjour en 1re ligne au Chemin des Dames (liaison 17e BCP et 269e RI)." },
+        { "nom": "Fulleren / Strueth / Saint-Ulrich (Alsace)", "coords": [47.5900, 7.1400], "type": "tranchee", "date": "26 août – 8 sept. 1917", "desc": "Travaux d'organisation sur la 2e position du secteur de Fulleren." },
+        { "nom": "Guewenheim & Michelbach", "coords": [47.7560, 7.1050], "type": "combat", "date": "12 sept. – 3 nov. 1917", "desc": "C.R. de Michelbach : coup de main allemand neutralisé le 5 oct. (tranchée 29, félicitations CA/DI) ; blessure grave et Légion d'Honneur du Cne Missoffe (7 oct.)." },
+        { "nom": "C.R. d'Aspach", "coords": [47.7636, 7.1497], "type": "combat", "date": "16–28 sept. & 22 oct.–3 nov. 1917", "desc": "P.A. 1 et P.A. 2 tenus en groupement avec le 226e RI ; embuscades nocturnes devant Geishag." },
+        { "nom": "Gildwiller (Tranchée de Beyreuth)", "coords": [47.6908, 7.1367], "type": "combat", "date": "13–25 nov. 1917", "desc": "Coup de main français réussi le 24 novembre (50 chasseurs du S/Lt Godin capturent un officier bavarois du 15e LBR)." },
+        { "nom": "Buchwald Sud / Dieffmatten (face à Burnhaupt)", "coords": [47.7120, 7.1420], "type": "combat", "date": "4–24 déc. 1917", "desc": "Dernier séjour en 1re ligne de 1917 : patrouilles, réglages d'artillerie et tirs antiaériens." },
+        { "nom": "Guevenatten / Bretten / Sternenberg", "coords": [47.6980, 7.0880], "type": "cantonnement", "date": "Nov. – 31 déc. 1917", "desc": "Cantonnements de repos (bombardement par gaz sur Sternenberg le 29 nov.) ; repos de fin d'année à Guevenatten." }
+      ],
+      "lignes": [
+        { "points": [[47.5900, 7.1400], [47.7560, 7.1050], [47.7636, 7.1497], [47.6908, 7.1367], [47.7120, 7.1420], [47.6980, 7.0880]], "style": "mouvement", "label": "Secteurs tenus en Haute-Alsace (août – déc. 1917)" }
+      ]
+    }
+  ]
+}

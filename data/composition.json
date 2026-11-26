@@ -1,0 +1,136 @@
+{
+  "mobilisation": {
+    "date": "2 – 8 août 1914",
+    "lieu": "Troyes (usines Delostal et Journée)",
+    "filiation": "Bataillon de réserve du 2e Bataillon de Chasseurs à Pied (Lunéville). Le 2e BCP actif comprenant les compagnies 1 à 6, les compagnies du 42e BCP sont numérotées de 7 à 10.",
+    "classes": "Réservistes des classes 1904, 1905, 1906, 1907, 1908, 1909 et 1910 (les classes 1908–1910, formant le complément éventuel du 2e BCP, rejoignent à Troyes au lieu de Lunéville, la classe 1913 étant mobilisable).",
+    "effectif_initial": {
+      "officiers": 17,
+      "hommes_troupe": 1118,
+      "dont_sous_officiers": 52,
+      "chevaux": 65,
+      "chevaux_detail": "5 appartenant à l'armée et 60 de réquisition"
+    },
+    "repartition_initiale": [
+      { "unite": "7e Compagnie", "effectif": "250 chasseurs et gradés" },
+      { "unite": "8e Compagnie", "effectif": "250 chasseurs et gradés" },
+      { "unite": "9e Compagnie", "effectif": "250 chasseurs et gradés" },
+      { "unite": "10e Compagnie", "effectif": "250 chasseurs et gradés" },
+      { "unite": "Section Hors Rang (S.H.R.)", "effectif": "83 chasseurs et gradés" },
+      { "unite": "Section de Mitrailleuses (S.M.)", "effectif": "29 chasseurs et gradés" },
+      { "unite": "Éclaireurs montés", "effectif": "6 éclaireurs de terrain du 23e Dragons de réserve (Vincennes)" }
+    ],
+    "vue_jmo": "image_004.jpg – image_005.jpg"
+  },
+  "rattachements": [
+    { "echelon": "Division", "unite": "70e Division d'Infanterie (initialement 70e Division de réserve)", "details": "Commandée par le général Bizard à la mobilisation puis par le général Fayolle dès l'automne 1914. Rattachement permanent sur toute la période 1914–1917." },
+    { "echelon": "Brigade / Infanterie divisionnaire", "unite": "139e Brigade (août 1914 – mars 1917), puis groupements divisionnaires de la 70e DI", "details": "Initialement commandée par le général Fayolle. Le 42e BCP combat constamment en binôme de relève avec le 44e BCP et aux côtés des 226e, 269e, 237e, 279e et 360e RI." },
+    { "echelon": "Corps d'Armée & Armées", "unite": "21e CA, 33e CA (Général Pétain), 10e Armée, 6e Armée, 77e DI (temporaire), G.A.N.", "details": "Engagé notamment au 33e CA et à la 10e Armée durant l'offensive d'Artois (1915), à la 6e Armée dans la Somme (1916, mis temporairement à disposition de la 77e DI fin oct. 1916), puis en Haute-Alsace fin 1917." }
+  ],
+  "encadrement_initial": [
+    { "unite": "État-Major", "cadres": "Cne Genet (Commandant du bataillon, adjudant-major du 2e BCP) ; S/Lt rés. Blanchetière (adjoint au chef de corps) ; S/Lt rés. Treille (officier d'approvisionnement) ; Dr Soulié (MAM 1re cl, 2e BCP) ; Dr Loederich / Laederich (MAM 2e cl rés.) ; Adjt-Chef Vignault (comptabilité) ; Adjt Guillet (adjudant de bataillon) ; Adjt rés. Friot (SHR)" },
+    { "unite": "Section de Mitrailleuses", "cadres": "S/Lt rés. Molas / Mollas (garde général des forêts)" },
+    { "unite": "7e Compagnie", "cadres": "Cne Bessey de Boissy (cadre compl. 2e BCP) ; Lt rés. Obry ; S/Lt rés. Jeanblanc ; Sgt Waeckel (fonct. adjudant)" },
+    { "unite": "8e Compagnie", "cadres": "Cne Vébert (cadre compl. 2e BCP) ; Lt rés. Chéneau ; S/Lt active Grandgirard (École militaire de Saint-Maixent) ; Adjts Lambert et Marion" },
+    { "unite": "9e Compagnie", "cadres": "Cne Gloxin (cadre compl. 2e BCP) ; Lt rés. Béguinot / Béquinot (garde général des forêts) ; Adjt-Chef Schalbar" },
+    { "unite": "10e Compagnie", "cadres": "Cne Charroy (officier de réserve) ; S/Lt rés. David ; S/Lt rés. Commergnat" }
+  ],
+  "chefs_de_bataillon": [
+    { "nom": "Cne puis Cdt Émile Henri Genet", "periode": "2 août 1914 – 7 juillet 1915", "notes": "Promu chef de bataillon le 4 sept. 1914, chevalier de la Légion d'Honneur le 11 oct. 1914. Évacué malade du 16 déc. 1914 au 13 janv. 1915 (intérims du Cne Bessey de Boissy puis du Cdt Bontemps), évacué définitivement le 7 juil. 1915 puis mis à disposition de la 139e Brigade le 26 sept. 1915.", "vues": "image_004.jpg, image_008.jpg, image_012.jpg, image_039.jpg" },
+    { "nom": "Cdt Lambrigot", "periode": "7 juillet 1915 – 8 janvier 1916", "notes": "Venu de l'État-Major de la 70e DI. Dirige le bataillon à Carleul / Souchez puis à Neuville-Saint-Vaast / La Folie (intérims du Cne Léandri en juil.–août et nov. 1915). Quitte le bataillon comme chef d'État-Major de la 5e DI.", "vues": "image_039.jpg, image_051.jpg" },
+    { "nom": "Cdt Goudot", "periode": "8 janvier 1916 – 17 mai 1916", "notes": "Venu de l'État-Major de la 6e Armée. Commande le bataillon lors de son engagement à Verdun (Douaumont et Fleury) et de la réorganisation des mitrailleuses (intérim du Cne Léandri en avril). Affecté à l'État-Major du 33e CA.", "vues": "image_051.jpg, image_060.jpg" },
+    { "nom": "Cdt Bessey de Boissy", "periode": "17 mai 1916 – 13 septembre 1916", "notes": "Ancien commandant de la 7e Cie (1914–1915), parti commander un bataillon du 237e RI en mai 1915 avant de revenir prendre la tête du 42e BCP. Dirige le bataillon à Remenauville puis dans la Somme ; grièvement blessé le 13 septembre 1916 devant Cléry / bois de Berlinval.", "vues": "image_060.jpg, image_068.jpg, image_076.jpg" },
+    { "nom": "Cdt Béjard", "periode": "27 septembre 1916 – 31 décembre 1917", "notes": "Venu du 5e bataillon du 269e RI. Commande le 42e BCP à Biaches, La Maisonnette, Autrêches, lors de la poursuite sur l'Ailette et Folembray, au Chemin des Dames et en Haute-Alsace (intérims du Cne Husson en mars 1917 et du Cne Adjudant-Major Missoffe en nov. et déc. 1917).", "vues": "image_076.jpg, image_088.jpg, image_101.jpg, image_107.jpg" }
+  ],
+  "evolutions_organiques": [
+    { "date": "22 mars 1915", "titre": "Transfert du dépôt à Troyes", "detail": "Après avoir été alimenté par les dépôts de Chalon-sur-Saône (automne 1914) puis de Givry (hiver 1914–1915), le dépôt du corps est transféré à Troyes.", "vue": "image_024.jpg" },
+    { "date": "Janvier 1916", "titre": "Peloton de Pionniers", "detail": "Constitution attestée d'un Peloton de Pionniers dédié aux travaux de tranchées, réparations de routes et aménagements d'urgence sous le feu (notamment devant La Folie puis lors de la poursuite de mars 1917).", "vue": "image_053.jpg" },
+    { "date": "21 février 1916", "titre": "Création du 2e Peloton de Mitrailleuses", "detail": "Arrivée d'un détachement de 66 gradés et chasseurs du dépôt permettant de dédoubler la puissance de feu automatique avant la montée à Verdun.", "vue": "image_055.jpg" },
+    { "date": "17 avril 1916", "titre": "Transformation en Compagnie de Mitrailleuses (C.M.)", "detail": "Par ordre du Général commandant la 70e DI, le 2e P.M. est dissous et le 1er P.M. est renforcé pour devenir la Compagnie de Mitrailleuses (C.M.) du bataillon.", "vue": "image_059.jpg" },
+    { "date": "23 juin 1916", "titre": "Passage de 4 à 3 compagnies de guerre", "detail": "Réorganisation majeure du bataillon en Lorraine : le bataillon de guerre ne compte plus que 3 compagnies de combat (7e, 8e et 9e Cies, portées chacune à 200 rationnaires), une C.M., l'E.M. et la S.H.R. La 10e Compagnie est détachée à Avrainville comme Compagnie de Dépôt divisionnaire (148 rationnaires).", "vue": "image_062.jpg" },
+    { "date": "25 août 1916", "titre": "Arrivée de l'équipe du Canon de 37", "detail": "Affectation au bataillon d'une équipe spécialisée (1 sergent, 1 caporal, 7 hommes) venue de la 10e Cie pour servir le canon d'infanterie de 37 mm.", "vue": "image_065.jpg" }
+  ],
+  "unites_equilibrees": [
+    {
+      "nom": "7e Compagnie",
+      "statut": "Compagnie de combat (1914 – 1917)",
+      "commandants": "Cne Bessey de Boissy (1914–mai 1915), Lt Maillard (tué mai 1915), Cne Léandri (mai 1915–juin 1916, puis sept.–oct. 1916), Cne Raoult (juin–sept. 1916), encadrée aussi par les officiers Burluraux, Husson, Chantrier, Brice, Godin, Brochet.",
+      "faits_marquants": "Engagée dans toutes les campagnes : grand'gardes et reconnaissances sur Sainte-Libaire (août 1914), combats de Carency (31 oct., 18 déc. 1914 et 9–12 mai 1915 : 54 pertes), offensive de Carleul (sept. 1915), droite du dispositif devant Douaumont (mars 1916), Remenauville (mai–juil. 1916), tête de colonne devant Cléry/Berlingots (13 sept. 1916) et bombardement de La Maisonnette (nov. 1916), franchissement de l'Ailette et prise de Folembray (mars 1917), C.R. Canal (juil. 1917) et Haute-Alsace."
+    },
+    {
+      "nom": "8e Compagnie",
+      "statut": "Compagnie de combat (1914 – 1917)",
+      "commandants": "Cne Vébert (évacué déc. 1914), Lt Monteil (janv.–mai 1915), Lt puis Cne Grandgirard (mai 1915–sept. 1916, promu Adjudant-Major), Lt Kraemer, Lt Muller, Lt Wizen, S/Lts Luciani, Ferrari, Bacconnet.",
+      "faits_marquants": "Résistance remarquée lors de l'attaque de nuit allemande sur Courbessaux (4–5 sept. 1914) ; assaut sur Carency (mai 1915) et percée de 200 m dans le parc de Carleul (16 juin 1915) ; renfort du 360e RI en 1re ligne à Fleury (3 avril 1916) ; 1re ligne au nord du Bois des Berlingots (14 sept. 1916) et à Biaches (oct. 1916) ; traversée de l'Ailette par bac et prise de la croupe 121 de Folembray puis attaque sur Verneuil (24–27 mars 1917) ; lourdes pertes lors de l'attaque du 4 juillet 1917 au C.R. Canal ; bombardement par gaz à Sternenberg (29 nov. 1917)."
+    },
+    {
+      "nom": "9e Compagnie",
+      "statut": "Compagnie de combat (1914 – 1917)",
+      "commandants": "Cne Gloxin (Légion d'Honneur juin 1915, blessé 17 juin 1915), Lt puis Cne Hugo (juin 1915–oct. 1917, blessé 4 nov. 1916), Lt Küss (oct. 1917), encadrée aussi par Béguinot, Schalbar (tué mai 1915), Mguébroff (tué janv. 1915), Bellon (tué sept. 1915), Brochet, Planchon, Boutin.",
+      "faits_marquants": "Défense du bois de Sainte-Libaire (2–4 sept. 1914) ; attaque du Bois 125 (18 déc. 1914) ; pénétration de tête dans Carency dès le 11 mai 1915 sous le Cne Gloxin ; assaut sur le parc de Carleul (16 juin) et enlèvement du boyau de l'Église face à Souchez (25 sept. 1915) ; 1re et 2e vagues à l'assaut de la tranchée des Berlingots (13 sept. 1916) et tranchée Darfour ; attaque sur la croupe de Verneuil (27 mars 1917) ; 7 intoxiqués aux obus asphyxiants aux carrières Le Buin (26 avril 1917) ; C.R. d'Autrêches et Haute-Alsace."
+    },
+    {
+      "nom": "10e Compagnie",
+      "statut": "Compagnie de combat (1914 – juin 1916), puis Compagnie de Dépôt divisionnaire",
+      "commandants": "Cne Charroy (blessé sept. 1914, évacué oct. 1914), Lt Friot (tué mai 1915), Cne Blanchetière (juin 1915–tué 3 fév. 1916), Cne Raoult (mai–juin 1916), puis Cne Léandri (juin–sept. 1916 au Dépôt).",
+      "faits_marquants": "Tenue sous bombardement devant Courbessaux et Bois d'Haraucourt (août–sept. 1914) ; durement éprouvée le 10 déc. 1914 à Carency (6 tués) et lors de l'offensive de mai 1915 ; assaut sur le nord du parc de Carleul (16 juin 1915) puis enlèvement du Château de Carleul et du boyau de Hindenburg (25 sept. 1915) ; combats meurtriers de l'entonnoir B10 (2–3 fév. 1916, mort du Cne Blanchetière) et Douaumont (mars 1916). Le 23 juin 1916, elle devient la Compagnie de Dépôt divisionnaire à Avrainville et alimente ensuite le bataillon en renforts et spécialistes (dont l'équipe du canon de 37)."
+    },
+    {
+      "nom": "Mitrailleuses (S.M. / P.M. / C.M.)",
+      "statut": "Section (1914), 1er & 2e Pelotons (fév. 1916), puis Compagnie de Mitrailleuses (avril 1916 – 1917)",
+      "commandants": "S/Lt puis Lt Molas (cité à l'Ordre de l'Armée, Légion d'Honneur juin 1915, blessé 25 sept. 1915), S/Lt Hutteau d'Origny (tué 16 juin 1915), S/Lt puis Lt Charles (blessé 15 sept. 1916), S/Lts Lodin de Lépinay, Tracol, Mairet, Sarton du Jonchay.",
+      "faits_marquants": "Appui feu constant en 1re ligne comme en flanquement : Courbessaux, Neuvireuil, Carency, Carleul (appui immédiat aux 9e et 10e Cies le 25 sept. 1915), engagement en ligne avec le 226e RI dès le 20 mars 1916 devant Douaumont, lourdes pertes le 13 sept. 1916 dans la Somme et enlizement héroïque de La Maisonnette (30 oct. 1916), tirs indirects et défense antiaérienne en Haute-Alsace (6 300 cartouches tirées le 19 nov. 1917 ; tirs contre 21 avions allemands le 17 déc. 1917)."
+    },
+    {
+      "nom": "S.H.R., Pionniers & Service de Santé",
+      "statut": "Soutien, génie d'assaut, ravitaillement et secours (1914 – 1917)",
+      "commandants": "Médecins Dr Soulié (Méd.-Major 2e cl), Dr Laederich, Dr Tizon, Dr Badin, Dr Rasis ; Officier d'approvisionnement Lt Treille ; Officier de détail Lt Vignault ; Pionniers sous S/Lt Mannhalter.",
+      "faits_marquants": "Ravitaillement en munitions et vivres sous les tirs de barrage (notamment à La Maisonnette en nov. 1916), évacuation des blessés, réparations vitales de routes sous le feu (route Moulin-sous-Touvent – Nampcel – Audignicourt dès 3 h du matin le 19 mars 1917), aménagement de tranchées et de boyaux (plusieurs pionniers gazés à la Tour du Pin les 9–10 fév. 1916)."
+    }
+  ],
+  "renforts": [
+    { "date": "1914-09-19", "nombre": 20, "origine": "Dépôt de Chalon-sur-Saône", "vue": "image_010.jpg" },
+    { "date": "1914-10-11", "nombre": 95, "origine": "Dépôt de Chalon-sur-Saône", "vue": "image_012.jpg" },
+    { "date": "1914-11-09", "nombre": 54, "origine": "Dépôt de Chalon (49) + 70e DI (5)", "vue": "image_015.jpg" },
+    { "date": "1914-11-19", "nombre": 132, "origine": "Dépôt de Chalon-sur-Saône", "vue": "image_015.jpg" },
+    { "date": "1914-11-20", "nombre": 29, "origine": "Train des Équipages (conducteurs TC/TR)", "vue": "image_015.jpg" },
+    { "date": "1914-11-24", "nombre": 134, "origine": "Dépôt de Chalon-sur-Saône", "vue": "image_015.jpg" },
+    { "date": "1915-01-22", "nombre": 72, "origine": "Dépôt de Givry", "vue": "image_020.jpg" },
+    { "date": "1915-03-06", "nombre": 20, "origine": "Dépôt de Givry", "vue": "image_023.jpg" },
+    { "date": "1915-03-10", "nombre": 27, "origine": "Dépôt de Givry", "vue": "image_023.jpg" },
+    { "date": "1915-03-23", "nombre": 159, "origine": "158e Régiment de marche (dont 29 artilleurs)", "vue": "image_024.jpg" },
+    { "date": "1915-05-14", "nombre": 100, "origine": "141e Régiment d'Infanterie", "vue": "image_031.jpg" },
+    { "date": "1915-05-20", "nombre": 200, "origine": "Dépôt de Troyes", "vue": "image_031.jpg" },
+    { "date": "1915-05-29", "nombre": 50, "origine": "4e Région", "vue": "image_032.jpg" },
+    { "date": "1915-06-23", "nombre": 159, "origine": "141e Régiment d'Infanterie", "vue": "image_038.jpg" },
+    { "date": "1915-07-27", "nombre": 75, "origine": "Dépôt de Troyes", "vue": "image_040.jpg" },
+    { "date": "1915-09-30", "nombre": 205, "origine": "141e Régiment d'Infanterie", "vue": "image_047.jpg" },
+    { "date": "1916-02-21", "nombre": 66, "origine": "Dépôt (constitution du 2e P.M.)", "vue": "image_055.jpg" },
+    { "date": "1916-04-10", "nombre": 110, "origine": "Dépôts des 1er et 2e BCP", "vue": "image_059.jpg" },
+    { "date": "1916-04-15", "nombre": 7, "origine": "Dépôt (mitrailleurs)", "vue": "image_059.jpg" },
+    { "date": "1916-08-02", "nombre": 78, "origine": "Dépôt divisionnaire (10e Cie)", "vue": "image_065.jpg" },
+    { "date": "1916-09-09", "nombre": 48, "origine": "Dépôt divisionnaire (10e Cie)", "vue": "image_066.jpg" },
+    { "date": "1916-09-24", "nombre": 84, "origine": "Dépôt divisionnaire (10e Cie)", "vue": "image_076.jpg" },
+    { "date": "1916-09-29", "nombre": 50, "origine": "Centre d'instruction du 29e BCP (cl. 1916)", "vue": "image_076.jpg" },
+    { "date": "1916-10-01", "nombre": 60, "origine": "Dépôt de Troyes", "vue": "image_076.jpg" },
+    { "date": "1916-10-24", "nombre": 85, "origine": "Dépôt divisionnaire", "vue": "image_078.jpg" },
+    { "date": "1916-12-04", "nombre": 75, "origine": "Dépôt divisionnaire", "vue": "image_083.jpg" },
+    { "date": "1916-12-16", "nombre": 113, "origine": "97e RI (via Dépôt divisionnaire)", "vue": "image_084.jpg" },
+    { "date": "1917-01-22", "nombre": 63, "origine": "Dépôt divisionnaire", "vue": "image_085.jpg" },
+    { "date": "1917-02-11", "nombre": 21, "origine": "Dépôt divisionnaire", "vue": "image_086.jpg" },
+    { "date": "1917-02-21", "nombre": 18, "origine": "Dépôt divisionnaire", "vue": "image_086.jpg" },
+    { "date": "1917-03-04", "nombre": 14, "origine": "Dépôt divisionnaire", "vue": "image_088.jpg" },
+    { "date": "1917-04-19", "nombre": 107, "origine": "Dépôt divisionnaire", "vue": "image_092.jpg" },
+    { "date": "1917-05-10", "nombre": 31, "origine": "Dépôt divisionnaire", "vue": "image_093.jpg" },
+    { "date": "1917-06-20", "nombre": 36, "origine": "Dépôt divisionnaire", "vue": "image_094.jpg" },
+    { "date": "1917-07-03", "nombre": 38, "origine": "Dépôt divisionnaire", "vue": "image_095.jpg" },
+    { "date": "1917-07-09", "nombre": 12, "origine": "Dépôt divisionnaire", "vue": "image_097.jpg" },
+    { "date": "1917-07-12", "nombre": 15, "origine": "Dépôt divisionnaire", "vue": "image_097.jpg" },
+    { "date": "1917-09-03", "nombre": 35, "origine": "C.I.D. (Centre d'Instruction Divisionnaire)", "vue": "image_099.jpg" },
+    { "date": "1917-09-14", "nombre": 12, "origine": "C.I.D.", "vue": "image_099.jpg" },
+    { "date": "1917-10-01", "nombre": 19, "origine": "C.I.D.", "vue": "image_100.jpg" },
+    { "date": "1917-10-03", "nombre": 4, "origine": "C.I.D.", "vue": "image_100.jpg" },
+    { "date": "1917-11-05", "nombre": 16, "origine": "C.I.D.", "vue": "image_102.jpg" },
+    { "date": "1917-11-08", "nombre": 11, "origine": "C.I.D.", "vue": "image_102.jpg" }
+  ]
+}

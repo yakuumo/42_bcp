@@ -1,0 +1,181 @@
+{
+  "campagnes": [
+    {
+      "id": "lorraine-1914",
+      "ordre": 1,
+      "titre": "Lorraine et Bataille du Grand-Couronné",
+      "periode": "Août – septembre 1914",
+      "annee": "1914",
+      "region": "Meurthe-et-Moselle (Lorraine)",
+      "vues": "image_004.jpg – image_011.jpg",
+      "resume": "Formé à Troyes dès le 2 août 1914, le 42e BCP est transporté en Lorraine le 8 août. Après ses premières positions défensives à Landremont, Bratte, Moivron et Leyr, il est engagé devant Courbessaux, Sainte-Libaire et le bois d'Haraucourt lors de la défense du Grand-Couronné de Nancy.",
+      "faits_cles": [
+        "8–9 août : transport ferroviaire Troyes → Pont-Saint-Vincent, puis marche vers Maxéville et Landremont.",
+        "19–25 août : avant-postes à Ajoncourt, Chénicourt, Aulnois-sur-Seille, Leyr et bois de Romémont.",
+        "30 août – 4 sept. : reconnaissances et combats autour du bois et de la ferme de Sainte-Libaire ; résistance de la 8e Cie lors de l'attaque de nuit du 4–5 sept. à Courbessaux.",
+        "5–6 septembre : terrible bombardement sur la croupe SO de Courbessaux (96 pertes : 7 morts, 88 blessés dont S/Lt David, 1 disparu) ; résistance saluée par l'Ordre de la 139e Brigade.",
+        "8–11 septembre : combats très meurtriers dans les vergers de Buissoncourt et au bois d'Haraucourt (plus de 110 pertes).",
+        "13–28 septembre : garde et reconnaissances sur Hoéville (côtes 301 et 328), Maixe, Einville et Parroy."
+      ],
+      "bataille_phare": {
+        "titre": "Défense de Courbessaux et du bois d'Haraucourt (5–11 sept. 1914)",
+        "pertes_estimees": "Environ 206 hommes hors de combat (21 tués, 180 blessés dont 3 officiers, 5 disparus)",
+        "unites_voisines": "44e BCP, 226e RI, 269e RI, 146e RI, 41e et 43e RIC"
+      }
+    },
+    {
+      "id": "artois-carency",
+      "ordre": 2,
+      "titre": "Artois — Course à la mer et bataille de Carency",
+      "periode": "Octobre 1914 – mai 1915",
+      "annee": "1914–1915",
+      "region": "Pas-de-Calais (Artois)",
+      "vues": "image_011.jpg – image_031.jpg",
+      "resume": "Transféré par voie ferrée de Nancy à Rouvroy le 29 septembre, le 42e BCP subit son baptême du feu nordiste lors des combats meurtriers de Neuvireuil, Acheville et Berthonval, avant de s'ancrer durant sept mois devant Carency jusqu'à l'assaut victorieux de mai 1915.",
+      "faits_cles": [
+        "2–9 octobre 1914 : combats très sanglants à Neuvireuil (2 oct.), Fresnoy et Acheville (3 oct.), puis ferme de Berthonval et chemin creux vers La Targette (5–9 oct.) : 479 hommes hors de combat (34 tués, 232 disparus, 213 blessés) et 7 officiers blessés.",
+        "31 octobre 1914 : entrée dans le secteur de Carency (face au Bois 125 et au Moulin Topart).",
+        "18 décembre 1914 : assaut infructueux contre le Bois 125 (54 pertes en quelques minutes sous feux d'enfilade), suivi de 68 évacuations pour œdème des pieds (21 déc.).",
+        "Janvier – avril 1915 : guerre de tranchées par rotations devant puis au S.-E. de Carency (repos à Caucourt, Camblain-l'Abbé, Mingoval, Hermin).",
+        "9–12 mai 1915 : offensive de la 70e DI (33e CA du général Pétain) sur Carency : prise des deux lignes allemandes (points B à γ), pénétration dans Carency dès le 11 mai, capture de 7 mitrailleuses, 1 canon-révolver et plus de 200 prisonniers. Citation à l'Ordre de la 10e Armée n° 75."
+      ],
+      "bataille_phare": {
+        "titre": "Combats d'octobre 1914 & Prise de Carency (9–12 mai 1915)",
+        "pertes_estimees": "486 pertes du 2 au 9 oct. 1914 ; plus de 250 pertes du 9 au 12 mai 1915 (dont 4 officiers tués)",
+        "unites_voisines": "44e BCP, 226e RI, 237e RI, 269e RI, 360e RI, 2e Zouaves, 23e BCA"
+      }
+    },
+    {
+      "id": "artois-souchez-folie",
+      "ordre": 3,
+      "titre": "Artois — Château de Carleul, Souchez et La Folie",
+      "periode": "Juin 1915 – février 1916",
+      "annee": "1915–1916",
+      "region": "Pas-de-Calais (Artois)",
+      "vues": "image_032.jpg – image_055.jpg",
+      "resume": "Après Carency, le bataillon combat neuf mois supplémentaires en Artois : d'abord devant le Château de Carleul et la Station de Souchez (attaques des 16 juin et 25 septembre 1915), puis dans le secteur de Neuville-Saint-Vaast et des vergers de la Folie durant l'hiver 1915–1916.",
+      "faits_cles": [
+        "16–17 juin 1915 : attaque du parc du Château de Carleul, freinée par le marais et les flanquements ennemis (132 pertes le 16 juin dont S/Lt Hutteau d'Origny tué ; Cne Gloxin et S/Lt Burluraux blessés le 17).",
+        "Juillet – août 1915 : relèves régulières en 1re ligne devant Carleul / Station de Souchez (tranchées Blanchetière, Nickler, Vaille, Baudelot), repos à Estrée-Cauchy et Houvelin.",
+        "25–28 septembre 1915 : offensive d'automne : les 9e et 10e Cies enlèvent le Château de Carleul et gagnent le boyau de l'Église face à Souchez ; violents bombardements les 26–28 sept. (plus de 160 pertes en quatre jours).",
+        "7 octobre 1915 – 19 février 1916 : secteur de Neuville-Saint-Vaast / La Folie (tranchées Durand, Lambrigot, Naux, Bourret, Ouvrages Blancs). Attaque bloquée le 11 oct., attaque surprise allemande repoussée le 30 oct., échec sur l'entonnoir B10 le 2 fév. 1916 (mort du Cne Blanchetière le 3 fév.), pionniers gazés les 9–10 fév.",
+        "20 février – 8 mars 1916 : retrait d'Artois en camions (Fillièvres), puis embarquement ferroviaire vers l'Oise (Le Plessier-sur-Saint-Just) et la Meuse."
+      ],
+      "bataille_phare": {
+        "titre": "Assauts du Château de Carleul (16 juin & 25 sept. 1915)",
+        "pertes_estimees": "155 pertes les 16–17 juin 1915 ; plus de 165 pertes du 25 au 28 sept. 1915",
+        "unites_voisines": "44e BCP, 226e RI, 269e RI, 279e RI, 360e RI, 77e DI, 12e CA (50e et 108e RI)"
+      }
+    },
+    {
+      "id": "verdun-1916",
+      "ordre": 4,
+      "titre": "Bataille de Verdun — Douaumont et Fleury",
+      "periode": "Mars – avril 1916",
+      "annee": "1916",
+      "region": "Meuse (Verdun)",
+      "vues": "image_056.jpg – image_059.jpg",
+      "resume": "Acheminé à Sainte-Menehould le 9 mars 1916, le 42e BCP monte dans l'enfer de Verdun le 20 mars. Il tient la ligne à l'est de la redoute de Douaumont puis est engagé en réserve à Fleury avant d'être relevé et réorganisé à l'arrière.",
+      "faits_cles": [
+        "9–19 mars : débarquement à Sainte-Menehould, marches par Éclaires, Sommaisne, Autrécourt et Belrupt.",
+        "20–23 mars : position de réserve au ravin de Vaux (talus de la voie ferrée Vaux–Fleury) ; les deux P.M. montent immédiatement en ligne avec le 226e RI ; attaque allemande aux liquides enflammés le 22 mars.",
+        "24–30 mars : relève du 5e Bn du 226e RI à l'Est de la redoute de Douaumont (de droite à gauche : 7e, 10e, 9e, 8e Cies). Attaque allemande repoussée le 29 mars sous un bombardement intense ; relève le 30 par le 44e BCP vers la caserne Villars (Verdun).",
+        "2–3 avril : réserve à Fleury (la 8e Cie renforce le 360e RI en 1re ligne) ; relève par le 129e RI vers Dugny puis retrait en camions le 6 avril.",
+        "17 avril : réorganisation des mitrailleuses à Chalaines (création de la Compagnie de Mitrailleuses)."
+      ],
+      "bataille_phare": {
+        "titre": "Défense à l'Est de la redoute de Douaumont (20 mars – 3 avril 1916)",
+        "pertes_estimees": "Près de 80 pertes nominatives en quinze jours de secteur (dont 15 tués et 1 officier blessé)",
+        "unites_voisines": "44e BCP, 226e RI, 237e RI, 279e RI, 360e RI, 129e RI"
+      }
+    },
+    {
+      "id": "woevre-1916",
+      "ordre": 5,
+      "titre": "Lorraine / Woëvre — Domèvre-en-Haye et Remenauville",
+      "periode": "Mai – juillet 1916",
+      "annee": "1916",
+      "region": "Meurthe-et-Moselle (Woëvre)",
+      "vues": "image_060.jpg – image_065.jpg",
+      "resume": "Après ses étapes de reconstitution, la 70e DI relève la 65e DI le 19 mai dans le secteur de Domèvre-en-Haye (entre le Bois de Mort-Mare et le Bois-le-Prêtre). C'est durant ce séjour que le bataillon passe de 4 à 3 compagnies de guerre.",
+      "faits_cles": [
+        "17 mai : le Commandant Bessey de Boissy prend le commandement du 42e BCP.",
+        "19 mai – 23 juillet : alternance régulière avec le 44e BCP en 1re ligne face à Remenauville (points du Haricot et du Bois de la Chambrotte ; repos à Saint-Jacques, Limey, Manonville, Jaillon, La Montjoie).",
+        "23 juin : réorganisation majeure — le bataillon de guerre passe à 3 compagnies actives (7e, 8e, 9e Cies à 200 rationnaires) et la 10e Cie est détachée à Avrainville comme Compagnie de Dépôt divisionnaire.",
+        "29 juin – 22 juillet : usure régulière par l'artillerie de tranchée et les torpilles (journée meurtrière du 29 juin ; pertes ponctuelles en juillet).",
+        "25 juillet – 11 août : repos et renforts à la caserne La Marche près de Toul."
+      ],
+      "bataille_phare": {
+        "titre": "Secteur de Remenauville et réorganisation du bataillon (mai – juil. 1916)",
+        "pertes_estimees": "Une cinquantaine de pertes d'usure en deux mois de secteur",
+        "unites_voisines": "44e BCP, 269e RI, 279e RI (70e DI relevant la 65e DI)"
+      }
+    },
+    {
+      "id": "somme-1916",
+      "ordre": 6,
+      "titre": "Bataille de la Somme — Cléry, Biaches et La Maisonnette",
+      "periode": "Août – novembre 1916",
+      "annee": "1916",
+      "region": "Somme",
+      "vues": "image_065.jpg – image_082.jpg",
+      "resume": "Transporté dans la Somme mi-août 1916 (6e Armée), le 42e BCP connaît l'un de ses engagements les plus rudes : assauts meurtriers devant Cléry et le Bois des Berlingots en septembre, tenue du secteur de Biaches en octobre, puis cinq jours d'enlizement et de bombardement incessant à La Maisonnette début novembre.",
+      "faits_cles": [
+        "12–25 août : trajet ferré Domgermain → Fouilloy (Oise), puis camions vers Frise / Éclusier / Camp n° 4 près de Froissy ; arrivée de l'équipe du canon de 37.",
+        "13 septembre : engagements offensifs très sanglants devant Cléry, le bois de Berlinval et la tranchée des Berlingots : 5 officiers blessés (dont le Cdt Bessey de Boissy et le Cne Raoult) et plus d'une centaine d'hommes hors de combat.",
+        "16–21 septembre : travaux et tenue à l'Est de Cléry (tranchée Darfour, boyau 676–674a) ; violent bombardement le 20 sept. (15 tués, 16 blessés).",
+        "27 septembre – 5 octobre : repos au camp 54 (Morcourt), prise de commandement du Commandant Béjard ; trois accidents meurtriers de grenades à l'exercice du 3 au 5 octobre.",
+        "6–12 octobre : tenue du secteur de Biaches le long du canal vers La Maisonnette (liaison 4e Spahis et 269e RI).",
+        "30 octobre – 4 novembre : mis à disposition de la 77e DI à La Maisonnette (tranchée Stettin, boyaux Aubert et Dolfuss) dans une boue extrême ; creusement d'une nouvelle 1re ligne sous bombardement continu (43 pertes le seul 3 novembre)."
+      ],
+      "bataille_phare": {
+        "titre": "Cléry / Bois des Berlingots (13–20 sept.) & La Maisonnette (30 oct.–4 nov. 1916)",
+        "pertes_estimees": "Plus de 260 pertes nominatives cumulées sur l'ensemble de la campagne de la Somme",
+        "unites_voisines": "44e BCP, 226e RI, 269e RI, 360e RI, 12e/14e/17e/52e/67e BCP, 4e/9e Cuirassiers, 159e RI"
+      }
+    },
+    {
+      "id": "oise-aisne-1917",
+      "ordre": 7,
+      "titre": "Oise et Aisne — Autrêches et poursuite du repli allemand",
+      "periode": "Décembre 1916 – juin 1917",
+      "annee": "1916–1917",
+      "region": "Oise & Aisne",
+      "vues": "image_083.jpg – image_094.jpg",
+      "resume": "Après deux mois et demi de guerre de position au C.R. de Hautebraye face à Autrêches, le 42e BCP se lance en mars 1917 à la poursuite de l'armée allemande lors du repli Alberich, franchit l'Ailette sous le feu, enlève Folembray et s'établit devant Barisis et Sinceny.",
+      "faits_cles": [
+        "20 décembre 1916 – 5 mars 1917 : alternance avec le 44e BCP au C.R. de Hautebraye (face à Autrêches et Ferme St-Victor, repos à Bitry / Caverne Moufflaye). Coup de main français le 27 fév. ; coup de main allemand repoussé au Saillant de l'Étoile le 4 mars.",
+        "18–20 mars 1917 : poursuite par Moulin-sous-Touvent, Belloy, Nampcel et Saint-Aubin (route réparée sous le feu par les pionniers).",
+        "24–27 mars 1917 : franchissement de l'Ailette (passerelle du Génie, tronc d'arbre et bac), prise de Marais-des-Champs, Courbessaux, Bois des Vaches, Bois du Midi, Folembray et croupe 121 (26 mars), puis attaque victorieuse de la croupe Ouest de Verneuil jusqu'aux fermes Le Buin et Aumont (27 mars).",
+        "30 mars – 1er juin 1917 : secteur d'Amigny-Rouy, Sinceny et Barisis (coup de main ennemi repoussé le 13 avril), réserve aux carrières Le Buin / Bernagousse (7 intoxiqués par obus asphyxiants le 26 avril), repos à Blérancourt et Moyvillers."
+      ],
+      "bataille_phare": {
+        "titre": "Franchissement de l'Ailette et prise de Folembray (24–27 mars 1917)",
+        "pertes_estimees": "Progression rapide de plus de 20 km avec pertes contenues face aux arrière-gardes allemandes",
+        "unites_voisines": "44e BCP, 57e BCP, 226e RI, 269e RI, 279e RI, 9e Cuirassiers"
+      }
+    },
+    {
+      "id": "chemindesdames-alsace-1917",
+      "ordre": 8,
+      "titre": "Chemin des Dames puis Haute-Alsace (Sundgau)",
+      "periode": "Juin – décembre 1917",
+      "annee": "1917",
+      "region": "Aisne puis Haut-Rhin (Alsace)",
+      "vues": "image_094.jpg – image_107.jpg",
+      "resume": "Engagé un mois entier sans répit au Chemin des Dames (Braye-en-Laonnois et Épine de Chevregny), le bataillon est ensuite transféré fin juillet vers la Haute-Saône puis la Haute-Alsace, où il mène une guerre active de coups de main et de patrouilles jusqu'à la fin de 1917.",
+      "faits_cles": [
+        "22 juin – 23 juillet 1917 (Chemin des Dames) : C.R. La Creute (22–27 juin), C.R. Canal (2–12 juillet : attaques allemandes repoussées les 4 juillet — défense héroïque du petit poste du caporal Besset — et 8 juillet, lourdes pertes), puis C.R. de l'Épine de Chevregny (19–23 juillet).",
+        "29 juillet – 25 août : transport ferré Vierzy → Genevreuille, repos à Arpenans (Haute-Saône) puis marches vers le Sundgau.",
+        "26 août – 8 septembre : travaux sur la 2e position du secteur de Fulleren (Saint-Ulrich, Mertzen, Strueth).",
+        "16 septembre – 3 novembre : groupement avec le 226e RI aux C.R. d'Aspach et de Michelbach ; coup de main allemand neutralisé le 5 octobre (tranchée 29, félicitations du CA et de la DI) ; blessure grave et Légion d'Honneur du Cne Missoffe (7 oct.).",
+        "13 novembre – 24 décembre : C.R. de Gildwiller (coup de main français réussi le 24 nov. sur la tranchée de Beyreuth : 50 chasseurs du S/Lt Godin capturent un officier bavarois) puis C.R. de Buchwald Sud devant Burnhaupt-le-Bas. Fin d'année au repos à Guevenatten (24–31 déc.)."
+      ],
+      "bataille_phare": {
+        "titre": "Défense du C.R. Canal (4–8 juil.) & Coup de main de Beyreuth (24 nov. 1917)",
+        "pertes_estimees": "77 pertes nominatives sur les six derniers mois de 1917 (dont 22 tués et 51 blessés)",
+        "unites_voisines": "226e RI (5e et 6e Bons), 269e RI, 360e RI, 17e BCP, 97e RI, 315e RI, 56e DI"
+      }
+    }
+  ]
+}

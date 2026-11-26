@@ -1,0 +1,11 @@
+{
+  "_mode_d_emploi": "Pour associer une fiche Geneanet, Mémoire des Hommes ou une note personnelle à un chasseur, ajoutez une entrée ci-dessous en utilisant son identifiant (id) affiché dans l'index du site (bouton 'Lien' sur chaque ligne). Les liens ajoutés ici sont fusionnés automatiquement avec data/index_noms.json.",
+  "liens": {
+    "exemple-ne-pas-afficher": {
+      "geneanet_url": "",
+      "mdh_url": "",
+      "fiche_matricule_url": "",
+      "notes": ""
+    }
+  }
+}

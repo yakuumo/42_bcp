@@ -1,0 +1,82 @@
+{
+  "citations": [
+    {
+      "date": "1914-09-06",
+      "date_affiche": "5 – 6 septembre 1914",
+      "niveau": "Ordre de la 139e Brigade",
+      "beneficiaire": "42e Bataillon de Chasseurs à Pied",
+      "lieu": "Courbessaux (Lorraine — Grand-Couronné)",
+      "vue_jmo": "image_008.jpg",
+      "resume": "Sous un bombardement terrible durant deux journées entières sur la croupe au sud-ouest de Courbessaux, alors que sa droite se trouve découverte par le repli du 146e RI, le bataillon tient fermement ses tranchées malgré 96 pertes (7 morts, 88 blessés dont le S/Lt David, 1 disparu).",
+      "extrait": "« La résistance tenace du Bataillon (d'après l'ordre de la Brigade) a permis à la 70e Division de conserver ses positions. »"
+    },
+    {
+      "date": "1915-05-10",
+      "date_affiche": "10 mai 1915 (inscrite au JMO le 13 mai)",
+      "niveau": "Ordre des Armées (Général Joffre)",
+      "beneficiaire": "33e Corps d'Armée (dont la 70e Division et le 42e BCP)",
+      "lieu": "Offensive d'Artois (Carency — Souchez)",
+      "vue_jmo": "image_031.jpg",
+      "resume": "Citation collective adressée par le Général en Chef Joffre au 33e Corps d'Armée du général Pétain (70e DI, 77e DI et Division Marocaine) au lendemain de la percée du 9 mai 1915 : plus de trois kilomètres gagnés d'une seule haleine, 25 mitrailleuses, 6 canons et 2 000 prisonniers capturés.",
+      "extrait": "Citation à l'Ordre des Armées du 33e Corps d'Armée commandé par le général Pétain pour le succès éclatant de l'attaque du 9 mai 1915."
+    },
+    {
+      "date": "1915-06-01",
+      "date_affiche": "1er juin 1915 (transcrite au JMO le 21 juin)",
+      "niveau": "Ordre de la 10e Armée (n° 75)",
+      "beneficiaire": "42e Bataillon de Chasseurs à Pied, Cdt Genet et 17 cadres",
+      "lieu": "Prise de Carency (9 – 12 mai 1915)",
+      "vue_jmo": "image_037.jpg",
+      "resume": "Récompense l'enlèvement brillant des deux lignes allemandes entre les points B et γ le 9 mai puis la pénétration dans Carency dès le 11 mai, avec la capture de 7 mitrailleuses, 1 canon-révolver et plus de 200 prisonniers. Outre la citation collective et 17 citations individuelles à l'Ordre de l'Armée, 91 autres citations (17 CA, 32 Division, 24 Brigade, 18 Bataillon) sont décernées.",
+      "extrait": "Citation à l'Ordre de la 10e Armée n° 75 du 1er juin 1915 pour le 42e BCP, qui s'est emparé de 7 mitrailleuses, 1 canon-révolver et plus de 200 prisonniers lors des combats des 9–12 mai 1915."
+    },
+    {
+      "date": "1917-10-06",
+      "date_affiche": "6 octobre 1917",
+      "niveau": "Félicitations du Général Cdt le Corps d'Armée et du Général Cdt la 70e DI (note n° 6898/1)",
+      "beneficiaire": "Commandant Béjard, officiers, gradés et chasseurs du 42e BCP",
+      "lieu": "C.R. de Michelbach — Tranchée 29 (Haute-Alsace)",
+      "vue_jmo": "image_101.jpg",
+      "resume": "Le 5 octobre à l'aube, un fort coup de main allemand aborde la tranchée 29 et le P.O. de l'Arbre Camouflé après un bombardement d'une demi-heure ; grâce à l'évacuation préventive ordonnée la veille, l'ennemi ne capture aucun prisonnier et abandonne un matériel considérable sur le terrain.",
+      "extrait": "Félicitations officielles adressées au Commandant Béjard pour ses dispositions tactiques et à tout le 42e BCP pour sa tenue sous le bombardement."
+    }
+  ],
+  "decorations_notables": [
+    { "date": "11 oct. 1914", "nom": "Commandant Genet", "unite": "E.M.", "decoration": "Chevalier de la Légion d'Honneur", "lieu": "Mont-Saint-Éloi (remise par le général Fayolle)", "vue_jmo": "image_012.jpg" },
+    { "date": "10 janv. 1915", "nom": "Sergent Arthuis & Chasseur Cartal", "unite": "10e Cie / Troupe", "decoration": "Médaille Militaire", "lieu": "Maisnil-Bouche (devant le bataillon rassemblé)", "vue_jmo": "image_020.jpg" },
+    { "date": "27 janv. 1915", "nom": "Cne Bessey de Boissy, S/Lt Commergnat, 2e cl Hennequin", "unite": "7e, 10e et 9e Cies", "decoration": "Citation à l'Ordre de l'Armée (n° 47)", "lieu": "Combats de Neuvireuil et d'Artois", "vue_jmo": "image_021.jpg" },
+    { "date": "17 fév. 1915", "nom": "S/Lt Molas", "unite": "S.M. / P.M.", "decoration": "Citation à l'Ordre de la 10e Armée", "lieu": "Conduite de la section de mitrailleuses", "vue_jmo": "image_022.jpg" },
+    { "date": "19 mai / 5 juin 1915", "nom": "Capitaine Gloxin", "unite": "9e Cie", "decoration": "Chevalier de la Légion d'Honneur", "lieu": "Revue de Grand-Servins (pénétration dans Carency)", "vue_jmo": "image_033.jpg" },
+    { "date": "21 juin 1915", "nom": "Lieutenant Molas", "unite": "P.M.", "decoration": "Chevalier de la Légion d'Honneur", "lieu": "Combats des 9–12 mai 1915", "vue_jmo": "image_037.jpg" },
+    { "date": "21 juin 1915", "nom": "Adjt Coutant, Adjt Charles, Sgt-Fr Sarrazin, Chr Chérault (+ grands blessés Pierre, Barreau, Combe)", "unite": "7e, 9e, 10e Cies", "decoration": "Médaille Militaire", "lieu": "Attaques des 9–12 mai 1915", "vue_jmo": "image_037.jpg" },
+    { "date": "23 août 1915", "nom": "Sergent Badoux", "unite": "8e Cie", "decoration": "Médaille Militaire", "lieu": "Remise devant le bataillon rassemblé", "vue_jmo": "image_041.jpg" },
+    { "date": "20 sept. 1915", "nom": "Capitaine Léandri", "unite": "7e Cie", "decoration": "Chevalier de la Légion d'Honneur", "lieu": "Houvelin (devant le bataillon rassemblé)", "vue_jmo": "image_042.jpg" },
+    { "date": "7 oct. 1917", "nom": "Capitaine Adjudant-Major Missoffe", "unite": "E.M.", "decoration": "Chevalier de la Légion d'Honneur", "lieu": "Remise à l'ambulance par le Général de CA après blessure grave à la tête en reconnaissance", "vue_jmo": "image_101.jpg" }
+  ],
+  "dossiers_vie_front": [
+    {
+      "titre": "L'épreuve de l'eau, du froid et de la boue",
+      "periode": "Décembre 1914 & Octobre 1916",
+      "vues": "image_018.jpg, image_078.jpg – image_082.jpg",
+      "texte": "Bien au-delà des assauts, l'usure climatique marque profondément le JMO. Dès le 21 décembre 1914 devant Carency, après plusieurs jours passés sous la pluie dans des tranchées inondées, 68 chasseurs atteints d'œdème aux pieds (« pied de tranchée ») sont incapables de marcher, contraignant le commandement à faire relever le bataillon par le 23e BCA. Deux ans plus tard, dans la Somme (30 octobre 1916 devant La Maisonnette), les boyaux écroulés transforment la relève en calvaire : la compagnie de mitrailleuses et un peloton de l'arrière-garde mettent cinq heures pour s'arracher à l'enlizement et franchir les 800 derniers mètres."
+    },
+    {
+      "titre": "Les armes nouvelles : liquides enflammés, gaz et canons de 37",
+      "periode": "1916 – 1917",
+      "vues": "image_054.jpg, image_056.jpg, image_065.jpg, image_093.jpg, image_104.jpg",
+      "texte": "Le registre permet de suivre la modernisation brutale du champ de bataille. Les 9–10 février 1916 à la Tour du Pin (Artois), plusieurs hommes du Peloton de Pionniers sont incommodés par les gaz ; le 26 avril 1917 aux carrières Le Buin, un bombardement d'obus asphyxiants intoxique 7 chasseurs de la 9e Cie, suivi d'autres tirs toxiques en Alsace (23 et 29 novembre 1917 à Gildwiller et Sternenberg). À Douaumont (22 mars 1916), le bataillon fait face aux jets de liquides enflammés allemands. Côté français, le 42e BCP se dote progressivement de fusils-mitrailleurs, de grenades à fusil V.B., d'une Compagnie de Mitrailleuses (avril 1916) et d'une équipe de canon de 37 mm (août 1916)."
+    },
+    {
+      "titre": "Les risques de l'instruction à l'arrière : la série noire d'octobre 1916",
+      "periode": "3 – 5 octobre 1916 (Camp 54, Morcourt)",
+      "vues": "image_076.jpg – image_077.jpg",
+      "texte": "Même au repos, le danger demeure constant. Entre le 3 et le 5 octobre 1916 au camp 54 près de Morcourt (Somme), trois accidents de grenades en trois jours frappent le bataillon pendant l'entraînement : deux éclatements prématurés et une chute de grenade amorcée blessent deux cadres (le Cne Léandri et l'Adjt-Chef Barault) ainsi que deux chasseurs, et coûtent la vie à trois hommes (le 2e cl Guillesson, le sergent Baron et le caporal Forestier)."
+    },
+    {
+      "titre": "Petits postes, patrouilles et coups de main",
+      "periode": "Juillet & Novembre 1917",
+      "vues": "image_096.jpg, image_103.jpg – image_104.jpg",
+      "texte": "En 1917, la guerre de position repose sur la vigilance des petits postes et la maîtrise du no man's land. Le 4 juillet 1917 au C.R. Canal (Braye-en-Laonnois), des grenadiers combattent en bras de chemise ; attaqué par une quarantaine d'assaillants, le petit poste du caporal Besset perd ses trois chasseurs, mais Besset met l'ennemi en fuite et abat un sous-officier allemand. Le 24 novembre 1917 en Haute-Alsace, un coup de main soigneusement préparé de 50 chasseurs menés par le S/Lt Godin (et les aspirants Laniesse et Célerier) enlève la tranchée de Beyreuth et capture un officier de la 30e Division bavaroise (S/Lt Thomas du 15e L.B.R.)."
+    }
+  ]
+}

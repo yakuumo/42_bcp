@@ -1,0 +1,18 @@
+{
+  "titre": "42e Bataillon de Chasseurs à Pied",
+  "sous_titre": "Journal de Marche et des Opérations — 2 août 1914 – 31 décembre 1917",
+  "liens_officiels": {
+    "mdh_jmo": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/recherche-dans-les-jmo-de-larmee-de-terre",
+    "mdh_mpf": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale",
+    "mdh_inventaire": "https://www.memoiredeshommes.defense.gouv.fr/consultation-inventaire",
+    "shd_42bcp": "https://www.servicehistorique.sga.defense.gouv.fr/ark/1121934",
+    "geneanet_recherche_base": "https://www.geneanet.org/fonds/individus/?go=1&nom="
+  },
+  "source_jmo": {
+    "intitule": "42e Bataillon de chasseurs — Journal de marches et opérations (registre 8 bis)",
+    "periode": "2 août 1914 – 31 décembre 1917",
+    "organisme": "Service historique de la Défense (SHD), portail Mémoire des Hommes",
+    "vues_depouillees": 105,
+    "remarque_1918": "Ce site s'appuie exclusivement sur le premier registre du JMO (août 1914 – décembre 1917). La campagne de 1918 et la dissolution d'avril 1919 relèvent d'un second registre distinct."
+  }
+}
